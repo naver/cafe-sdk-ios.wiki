@@ -5,7 +5,7 @@ This page is guide document of NAVER CAFE SDK for iOS
 * [Update Notes](https://github.com/naver/cafe-sdk-ios/blob/master/CHANGELOG.md)
 
 ----
-### **Android Guide**
+### **iOS Guide**
 
 ### [한국어](https://github.com/naver/cafe-sdk-ios/wiki/%5B%ED%95%9C%5D-%EB%AA%A9%EC%B0%A8)
 
