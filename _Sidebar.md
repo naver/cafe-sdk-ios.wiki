@@ -6,4 +6,4 @@
 
 [Cocos-2dx](https://github.com/naver/cafe-sdk-cocos2dx/wiki)
 
-[iOS](https://github.com/naver/cafe-sdk-ios/wiki)
+[Android](https://github.com/naver/cafe-sdk-android/wiki)
