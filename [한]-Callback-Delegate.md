@@ -5,7 +5,9 @@
 * NAVER CAFE SDK에서 제공하는 Callback Delegate에 대하여 기술합니다.
 
 **1. Delegate 등록**
+
 Call back Delegate를 처리하고자 하는 ViewController를 NCSDKManager에 등록합니다.
+
 ```objc
 ...
 [[NCSDKManager getSharedInstance] setNcSDKDelegate:self];
