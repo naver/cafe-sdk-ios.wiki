@@ -107,7 +107,7 @@ typedef NS_ENUM(NSUInteger, GLArticlePostType) {
 ```
 
 --
-**11. stop**
+**6. dismissMainViewController**
 
 네이버카페SDK를 종료합니다.
 
