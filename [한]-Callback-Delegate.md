@@ -9,6 +9,7 @@
 Call back Delegate를 처리하고자 하는 ViewController를 NCSDKManager에 등록합니다.
 
 ```objc
+@interface ViewController () <NCSDKManagerDelegate>
 ...
 [[NCSDKManager getSharedInstance] setNcSDKDelegate:self];
 ...
