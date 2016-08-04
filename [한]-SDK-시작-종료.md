@@ -1,32 +1,35 @@
-###SDK 시작/종료
+## 네이버 카페 SDK 시작과 종료
 
-* NAVER CAFE SDK를 시작/종료하기 위한 메소드에 대하여 기술합니다.
+네이버 카페 SDK를 특정한 탭이 선택된 상태로 시작하거나 네이버 카페 SDK를 종료한다.
 
+### presentMainViewController: 메서드
 
+네이버 카페 SDK를 실행한다.
 
---
-**1. presentMainViewController**
-
-네이버카페SDK를 기본 탭(home)으로 실행
-
+```objective-c
 (void)presentMainViewController;
+```
 
-```objc
+다음은 presentMainViewController: 메서드를 구현한 예다.
 
+```objective-c
 /*
- 네이버 카페 메인 실행
+ 네이버 카페 SDK 실행
  */
 [[NCSDKManager getSharedInstance] presentMainViewController];
 ```
 
---
-**2. presentMainViewControllerWithTabIndex(특정 게시판)**
+### presentMainViewControllerWithTabIndex: 메서드
 
-네이버카페SDK를 특정 탭으로 실행
+특정한 탭이 선택된 상태로 네이버 카페 SDK 화면을 연다.
 
+```objective-c
 (void)presentMainViewControllerWithTabIndex:(NSUInteger)tabIndex;
+```
 
-```objc
+다음은 presentMainViewControllerWithTabIndex: 메서드를 구현한 예다.
+
+```objective-c
 typedef NS_ENUM(NSUInteger, GLTabType) {
     kGLTabTypeHome = 0,
     kGLTabTypeNotice = 1,
@@ -37,86 +40,80 @@ typedef NS_ENUM(NSUInteger, GLTabType) {
 /*
  네이버 카페 메인 TabIndex로 실행
  */
-//공지사항
+// 공지사항
 [[NCSDKManager getSharedInstance] presentMainViewControllerWithTabIndex:kGLTabTypeNotice];
-//이벤트
+// 이벤트
 [[NCSDKManager getSharedInstance] presentMainViewControllerWithTabIndex:kGLTabTypeEvent];
-//메뉴리스트
+// 게시판 목록
 [[NCSDKManager getSharedInstance] presentMainViewControllerWithTabIndex:kGLTabTypeMenuList];
-//프로필
+// 프로필
 [[NCSDKManager getSharedInstance] presentMainViewControllerWithTabIndex:kGLTabTypeProfile];
 ```
-
-
---
-**3. presentMainViewControllerWithArticleId**
-
-네이버카페SDK를 특정 게시글로 실행
-
+### presentMainViewControllerWithArticleId: 메서드
+게시판 글이 열린 상태로 네이버 카페 SDK 화면을 연다.
+```objective-c
 (void)presentMainViewControllerWithArticleId:(NSUInteger)articleId;
-
-```objc
-
+```
+다음은 presentMainViewControllerWithArticleId: 메서드를 구현한 예다.
+```objective-c
 /*
- 네이버 카페 게시글로 이동, 게시글 ID
+ 네이버 카페 게시글로 이동
  */
 [[NCSDKManager getSharedInstance] presentMainViewControllerWithArticleId:36];
 ```
 
+### presentArticlePostViewControllerWithMenuId: 메서드
 
---
-**4. presentArticlePostViewControllerWithMenuId**
+게시판 글쓰기 화면을 연다.
 
-네이버카페SDK를 글쓰기 작성 화면으로 실행
+```objective-c
+(void)presentArticlePostViewControllerWithMenuId:(NSInteger)menuId subject:(NSString *)subject content:(NSString *)content;
+```
 
-(void)presentArticlePostViewControllerWithMenuId:(NSInteger)menuId
-                                         subject:(NSString *)subject
-                                         content:(NSString *)content;
+다음은 presentArticlePostViewControllerWithMenuId: 메서드를 구현한 예다.
 
-
-```objc
-
+```objective-c
 /*
  네이버 카페 글쓰기 화면 실행
  */
 [[NCSDKManager getSharedInstance] presentArticlePostViewControllerWithMenuId:10 subject:@"제 점수는요" content:@"100점?"];
 ```
 
+### presentArticlePostViewControllerWithType: 메서드
 
---
-**5. presentArticlePostViewControllerWithType**
+이미지 파일이나 동영상 파일이 첨부된 상태로 게시판 글쓰기 화면을 연다.
 
-네이버카페SDK를 이미지 or 동영상 첨부 글쓰기 작성 화면으로 실행
+```objective-c
+(void)presentArticlePostViewControllerWithType:(GLArticlePostType)type menuId:(NSInteger)menuId subject:(NSString *)subject content:(NSString *)content filePath:(NSString *)filePath;
+```
 
-(void)presentArticlePostViewControllerWithType:(GLArticlePostType)type
-                                        menuId:(NSInteger)menuId
-                                       subject:(NSString *)subject
-                                       content:(NSString *)content
-                                      filePath:(NSString *)filePath;
+다음은 presentArticlePostViewControllerWithType: 메서드를 구현한 예다.
 
-```objc
+```objective-c
 typedef NS_ENUM(NSUInteger, GLArticlePostType) {
     kGLArticlePostTypeImage = 1,
     kGLArticlePostTypeVideo = 2,
 };
 ...
-//이미지 첨부
+// 이미지 첨부
 [[NCSDKManager getSharedInstance] presentArticlePostViewControllerWithType:kGLArticlePostTypeImage menuId:10 subject:@"" 
-//동영상 첨부
+// 동영상 첨부
 [[NCSDKManager getSharedInstance] presentArticlePostViewControllerWithType: kGLArticlePostTypeVideo menuId:10 subject:@"" content:@"" filePath:@""];
 ```
 
---
-**6. dismissMainViewController**
+### dismissMainViewController: 메서드
 
-네이버카페SDK를 종료합니다.
+네이버 카페 SDK를 종료한다.
 
+```objective-c
 (void)dismissMainViewController;
+```
 
-```objc
+다음은 dismissMainViewController: 메서드를 구현한 예다.
+
+```objective-c
 /*
- 네이버 카페 메인 종료
+ 네이버 카페 SDK 종료
  */
 [[NCSDKManager getSharedInstance] dismissMainViewController];
-
 ```
