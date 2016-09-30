@@ -6,7 +6,7 @@ In this page, we will describe settings for development environment and initiali
 
 The following steps show you how to set up your development environment in Xcode in order to use the NAVER Cafe SDK.
 
-1. Register a URL scheme that you entered when you registered your application to implement NAVER Login.
+1. Register a URL scheme as the first item that you entered when you registered your application to implement NAVER Login.
 2. Add the NAVER Login and AFNetworking libraries to your project.
 3. Go to **Build Settings** > **Other Linker Flags** and select the **-ObjC** option.
 4. Add the following libraries to **Link Binary With Libraries** under **Build Phases**. Specify **Status** of added libraries to **Required**.  
