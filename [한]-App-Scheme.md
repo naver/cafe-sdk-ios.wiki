@@ -8,9 +8,12 @@ App Scheme으로 이동하는 배너 이미지를 누르면 openURL: 메서드�
 
 ```objective-c
 - (BOOL)application:(UIApplication *)application openURL:(NSURL *)url sourceApplication:(NSString *)sourceApplication annotation:(id)annotation {
-//배너에 "gLinkSample://scheme_test" 등록
-    if ([@"scheme_test" isEqualToString:url.host]) {
-        //게임 상점으로 이동
+//관리 메뉴에서 등록된 Scheme을 AppDelegate에서 처리합니다.
+//ex : gLinkSample://test
+    if ([[url scheme] isEqualToString:@"gLinkSample"]) {
+        if ([[url host] isEqualToString:@"test"]) {
+            //todo
+        }
     }
 }
 ```
