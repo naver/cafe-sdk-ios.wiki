@@ -20,7 +20,7 @@ NAVER Cafe SDK合作申请方法，参阅Cafe SDK官方援助中心的指南。
 
 要使用NAVER Cafe SDK，需要一个NAVER Cafe的账号。Cafe账号是NAVER Cafe管理页面URL中**clubid** 参数的值。
 
-![Cafe账号](https://oss.navercorp.com/naver-cafe-sdk/cafe-sdk-android-ko/blob/master/guide/images/wiki/naver-cafe-id.png) 
+![Cafe账号](https://github.com/naver/cafe-sdk-android/blob/master/guide/images/wiki/clubID.png) 
 
 > 详细内容，请参阅[运营指南文件](https://github.com/naver/cafe-sdk-ios/tree/master/guide)。
 
