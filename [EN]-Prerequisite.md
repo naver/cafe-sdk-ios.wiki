@@ -20,7 +20,7 @@ You can obtain a client ID when you register your application in the NAVER Login
 
 In order to use the NAVER Cafe SDK, you are required to have the NAVER Cafe ID. You can see your ID via URL shown in red rectangle below in the Community Settings page, which is a value of the **clubid** parameter.
 
-![NAVER Cafe ID](https://github.com/naver/cafe-sdk-android/wiki/%5B%ED%95%9C%5D-%EC%84%A0%ED%96%89-%EC%9E%91%EC%97%85)  
+![NAVER Cafe ID](https://github.com/naver/cafe-sdk-android/blob/master/guide/images/wiki/clubID.png)  
 
 > For more information, see [Documentation](https://github.com/naver/cafe-sdk-ios/tree/master/guide).
 
