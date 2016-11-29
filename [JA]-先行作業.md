@@ -20,7 +20,7 @@ NAVER Cafe SDKでNAVER Login機能を用いてユーザー認証するには、�
 
 NAVER Cafe SDKを組み込むにはNAVER CafeのCafe IDが必要です。Cafe IDは、NAVER Cafe管理ページのURL内の**clubid**パラメータ値にあたります。
 
-![NAVER Cafe ID](https://oss.navercorp.com/naver-cafe-sdk/cafe-sdk-android-ko/blob/master/guide/images/wiki/naver-cafe-id.png)
+![NAVER Cafe ID](https://github.com/naver/cafe-sdk-android/blob/master/guide/images/wiki/clubID.png)
 
 > 詳細については、[運営ガイド](https://github.com/naver/cafe-sdk-ios/tree/master/guide)をご参照ください。
 
