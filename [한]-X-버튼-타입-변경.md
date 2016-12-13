@@ -5,7 +5,7 @@ X 버튼 클릭 시 동작할 타입을 변경한다.
 > * X 버튼 옵션 변경 기능은 플러그 SDK 2.2.0 이상부터 지원한다.  
 
 
-![theme](https://oss.navercorp.com/GLink/Android-public/blob/master/guide/images/wiki/xbutton_wiki.png?raw=true)
+![theme](https://github.com/naver/cafe-sdk-android/blob/master/guide/images/wiki/xbutton_wiki.png?raw=true)
 
 X 버튼 타입
 
