@@ -15,6 +15,10 @@
   − MediaPlayer.framework  
   − AVFoundation.framework  
   − CoreMedia.framework  
+  − AssetsLibrary.framework  
+  − Security.framework  
+  − ImageIO.framework  
+  − QuartzCore.framework  
 5. 在**Build Phases**d**的Link Binary With Libraries**添加**ReplayKit.framework**库。**Status**设置为**Optional**。
 
 ### 2. NAVER Cafe SDK 初始化

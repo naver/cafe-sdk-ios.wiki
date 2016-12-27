@@ -21,6 +21,10 @@ The following steps show you how to set up your development environment in Xcode
   − MediaPlayer.framework  
   − AVFoundation.framework  
   − CoreMedia.framework  
+  − AssetsLibrary.framework  
+  − Security.framework  
+  − ImageIO.framework  
+  − QuartzCore.framework  
 5. Add the **ReplayKit.framework** library to **Link Binary With Libraries** under **Build Phases**. Specify **Status** to **Optional**.
 
 ### Initialize the NAVER Cafe SDK

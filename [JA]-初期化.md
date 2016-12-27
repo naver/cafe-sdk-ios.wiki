@@ -15,6 +15,10 @@ NAVER Cafe SDKを使用するには、Xcodeで次のように開発環境を設�
   − MediaPlayer.framework  
   − AVFoundation.framework  
   − CoreMedia.framework  
+  − AssetsLibrary.framework  
+  − Security.framework  
+  − ImageIO.framework  
+  − QuartzCore.framework  
 5. **Build Phases**の **Link Binary With Libraries**に **ReplayKit.framework** ライブラリを追加します。 **Status**は、**Optional**で設定します。
 
 ### 2. NAVER Cafe SDKの初期化
