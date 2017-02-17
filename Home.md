@@ -1,5 +1,4 @@
-<br />
-PLUG SDK 적용 및 API 관련 문서는 아래 링크를 참조하시기 바랍니다.<br />
+PLUG SDK 적용 및 API 관련 문서는 아래 링크를 참조하시기 바랍니다.<br /><br />
 
 - PLUG SDK 적용 가이드 - [https://github.com/naver/cafe-sdk-ios/blob/master/README.md](https://github.com/naver/cafe-sdk-ios/blob/master/README.md)
  
