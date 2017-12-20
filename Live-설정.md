@@ -2,7 +2,7 @@
 PLUG LIVE SDK를 사용하려면 XCode에서 다음과 같이 개발 환경을 설정합니다.
 
 1. **Build Phases**의 **Link Binary With Libraries**에 추가한다.
-- NaverCafeSDKLive.framework 
+- NaverCafeSDKLive.framework (샘플 프로젝트에 포함)
 
 2. **Build Phases**의 **Link Binary With Libraries**
 - AVKit.framework
