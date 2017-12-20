@@ -1,24 +1,23 @@
-### 1. iOS SDK 사용시 필요한 권한
-Privacy - Camera Usage Description
+### 1. 라이브러리 추가
+PLUG LIVE SDK를 사용하려면 XCode에서 다음과 같이 개발 환경을 설정합니다.
 
-Privacy - Photo Library Usage Description
+1. **Build Phases**의 **Link Binary With Libraries**에 추가한다.
+- NaverCafeSDKLive.framework 
 
+2. **Build Phases**의 **Link Binary With Libraries**
+- AVKit.framework
+- AVFoundation.framework
 
+3. **General**의 **Embdded Binaries**
+- KaleidoCore.framwork
 
-### 2. iOS SDK 3.0.0 추가 System Libraries
-AVKit.framework
+### 2. 프로젝트 설정
 
-AVFoundation.framework
-
-
-
-### 3. iOS SDK 3.0.0 추가 Thirdparty Libraries
-XCode > General > Embdded Binaries 
-
-KaleidoCore.framwork 추가 (Unity Package 에 포함되어 있습니다.)
-
-
-### 4. Info.plist 
+1. LIVE 기능 사용시 필요한 권한
+PLUG SDK LIVE 기능 사용시 필요한 권한을 info.plist에 추가한다.
+- Privacy - Camera Usage Description
+- Privacy - Photo Library Usage Description
+- Info.plist 
 ````
 …
 	<key>LSApplicationQueriesSchemes</key>
