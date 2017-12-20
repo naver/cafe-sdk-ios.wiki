@@ -9,7 +9,7 @@ PLUG LIVE SDK를 사용하려면 XCode에서 다음과 같이 개발 환경을 �
 - AVFoundation.framework
 
 3. **General**의 **Embdded Binaries**
-- KaleidoCore.framwork
+- KaleidoCore.framwork (샘플 프로젝트에 포함)
 
 ### 2. 프로젝트 설정
 
